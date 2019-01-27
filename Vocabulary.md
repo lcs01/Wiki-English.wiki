@@ -1,9 +1,21 @@
+Essential in programming : 
+
+ - computing : informatique
+
+ - while : tant que 
+
+ - loop : boucle
+
+ - 
+
+
+
 
 Basis : 
 
 
 
-- computing : informatique
+
 
  - translator : traducteur application 
 
