@@ -6,6 +6,86 @@ Essential in programming :
 
  - loop : boucle
 
+ - length : longueur
+
+
+ - to start:commencer 
+
+ - to finish : finir 
+
+ - time : temps 
+
+ - speed : vitesse
+
+
+ - random : aleatoire
+
+
+ - full : plein 
+
+ - stacks : paquets ,rayons 
+
+
+ - main : principale 
+ 
+ - game : jeu 
+
+ - object : objet 
+
+
+
+ - counter, timer : compteur 
+
+ - syntax : syntaxe 
+
+
+ - power : pouvoir 
+
+ - front : face / devant  
+
+ - array : tableau     
+ 
+ - computer : ordinateur 
+                               
+ - back : derriere 
+
+ - social network : reseaux sociaux 
+
+ - network : reseau
+
+ - if : si
+ 
+ - else : sinon
+
+ - else if : sinon si
+
+
+ - utilisateur : user 
+
+ - number : nombre
+
+
+ - touch : toucher 
+
+ - column : colonne 
+
+ - static : statique 
+
+ - void : vide 
+
+ - top : haut
+
+ - bottom : bas
+
+ - right : droit 
+
+ - left : gauche 
+
+ - height : longueur
+
+ - width : largueur 
+
+
  - 
 
 
@@ -31,8 +111,6 @@ Basis :
 
  - teacher : professeur 
 
- - computer : ordinateur
-
  - mom : maman
 
  - dad : papa
@@ -46,9 +124,7 @@ Basis :
  - to learn : lire 
 
  - food : nourriture 
-
- - array : tableau     
-                                  
+                                 
  - salt : sel 
 
  - sugar : sucre
@@ -58,28 +134,14 @@ Basis :
  - arm : bras 
 
  - weapon : arme
-
- - front : face / devant   
-                               
- - back : derriere 
-
-
 			 
  - table : table
 
  - chair : chaise 
 
- - social network : reseaux sociaux 
-
- - network : reseau
 
  - sofa / couch: canapé 
 
- - if : si
- 
- - else : sinon
-
- - else if : sinon si
 
  - because : parce que 
 
@@ -88,10 +150,6 @@ Basis :
  - pig : cochon
 
  - lion : lion 
-
- - utilisateur : user 
-
- - number : nombre
 
  - leg : jambe 
 
@@ -107,15 +165,7 @@ Basis :
 
  - ice : glace 
 
- - power : pouvoir 
-
  - bread : pain
-
- - object : objet 
-
- - counter, timer : compteur 
-
- - syntax : syntaxe 
 
  - pineapple : ananas 
 
@@ -133,19 +183,8 @@ Basis :
 
  - loser : perdant lose : défaite
 
- - game : jeu 
-
- - touch : toucher 
-
- - column : colonne 
-
- - static : statique 
-
- - void : vide 
 
  - lie : mensonge
-
- - computer : ordinateur 
 
  - god : dieu 
 
@@ -155,22 +194,7 @@ Basis :
 
  - violence : violence 
 
- - main : principale 
-
  - juice : jus 
-
- - full : plein 
-
- - stacks : paquets ,rayons 
-
-
- - top : haut
-
- - bottom : bas
-
- - right : droit 
-
- - left : gauche 
 
  - moon :  lune
 
@@ -185,8 +209,6 @@ Basis :
  - milk : lait 
 
  - money : argent
-
- - random : aleatoire
 
  - bag : sac
 
@@ -239,6 +261,7 @@ Basis :
  - glasses : lunettes 
 
  - montre : watch  
+
  - alibi : alibi , excuse 
 
  - apologize , excuse : excuse 
@@ -263,25 +286,11 @@ Basis :
 
  -  all : tout 
 
- - time : temps 
-
- - speed : vitesse
-
- - height : longueur
-
- - width : largueur 
-
  - holidays : vacances
 
  - american : americain 
 
  - history : histoire 
-
- - loop : boucle 
-
- - to start:commencer 
-
- - to finish : finir 
 
  - peach : peche 
 
