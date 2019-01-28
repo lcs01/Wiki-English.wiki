@@ -1,5 +1,7 @@
 Essential in programming : 
 
+ - upfront : à l'avant
+
  - computing : informatique
 
  - while : tant que 
